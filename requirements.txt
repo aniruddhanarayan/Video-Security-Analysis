@@ -1,0 +1,21 @@
+# Streamlit Cloud optimized requirements
+streamlit>=1.28.0
+numpy>=1.21.0
+pandas>=1.3.0
+opencv-python-headless>=4.5.0
+Pillow>=8.0.0
+plotly>=5.0.0
+psutil>=5.8.0
+requests>=2.25.0
+
+# Testing (Development - Optional)
+pytest>=6.0.0
+selenium>=4.0.0
+webdriver-manager>=3.8.0
+pytest-html>=3.1.0
+faker>=13.0.0
+
+# Additional Dependencies
+beautifulsoup4>=4.10.0
+jsonschema>=4.0.0
+pyyaml>=6.0
